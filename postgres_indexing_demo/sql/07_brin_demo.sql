@@ -1,0 +1,3 @@
+CREATE INDEX idx_age_brin ON employees USING BRIN(age);
+
+EXPLAIN ANALYZE SELECT * FROM employees WHERE age BETWEEN 25 AND 30;
